@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aya Hussein | Data & BI Reporting Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mono">AH</span>
+        <span class="brand-sep">|</span>
+        <span class="brand-text" data-i18n="brand">PORTFOLIO</span>
+      </a>
+      <div class="topbar-actions">
+        <button id="langToggle" class="util-btn" aria-label="Toggle language">عربي</button>
+        <button id="themeToggle" class="util-btn" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-identity">
+          <div class="avatar-wrap">
+            <img src="assets/aya_profile.jpg" alt="Aya Hussein" class="avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="avatar-fallback" style="display:none;">AH</div>
+          </div>
+          <span class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="openToWork">Open to Work & Freelance</span>
+          </span>
+        </div>
+
+        <p class="eyebrow" data-i18n="heroEyebrow">DATA &amp; BI REPORTING ANALYST</p>
+        <h1 class="hero-title" data-i18n="heroName">Aya Hussein</h1>
+        <p class="hero-role">
+          <span id="typedRole">Power BI Developer</span><span class="cursor">|</span>
+        </p>
+        <p class="hero-sub" data-i18n="heroSub">
+          I turn customer operations, QA audits, and raw metrics into executive dashboards leaders can act on.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://www.linkedin.com/in/aya-hussein-460985418/" target="_blank" rel="noopener" class="btn btn-gold">
+            <span data-i18n="btnLinkedIn">LinkedIn</span>
+          </a>
+          <a href="assets/Aya_Hussein_Data_Analyst_CV.pdf" download class="btn btn-outline">
+            <span data-i18n="btnCV">Download CV</span>
+          </a>
+          <a href="mailto:yoyo.hussein6644@gmail.com" class="btn btn-outline">
+            <span data-i18n="btnEmail">Email</span>
+          </a>
+          <a href="https://github.com/aya-hussein-bi" target="_blank" rel="noopener" class="btn btn-outline">
+            <span>GitHub</span>
+          </a>
+          <a href="https://mostaql.com/u/Aya_analyst01" target="_blank" rel="noopener" class="btn btn-outline">
+            <span data-i18n="btnMostaql">Mostaql</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- macOS Interactive Showcase Window -->
+      <div class="hero-showcase">
+        <div class="mac-window">
+          <div class="mac-bar">
+            <div class="mac-dots">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            </div>
+            <span class="mac-title" id="showcaseTitle">VoxServe Global CX — BPO Analytics</span>
+            <span class="mac-badge">POWER BI</span>
+          </div>
+          <div class="mac-screen">
+            <img id="showcaseImg" src="assets/proj_01_voxserve.png" alt="VoxServe Global CX Dashboard" />
+          </div>
+        </div>
+        <div class="featured-float">
+          <span class="float-eyebrow" data-i18n="featuredLabel">FEATURED PROJECT</span>
+          <h3 id="floatTitle">VoxServe Global CX</h3>
+          <p id="floatStat">600 Calls • 240 QA Audits • 84% QA Pass</p>
+          <div class="slide-dots" id="slideDots">
+            <button class="sdot active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="sdot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="sdot" data-slide="2" aria-label="Slide 3"></button>
+            <button class="sdot" data-slide="3" aria-label="Slide 4"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Sticky Pill Nav -->
+    <nav class="pill-nav" id="pillNav">
+      <a href="#about" class="nav-link active" data-i18n="navAbout">About</a>
+      <a href="#skills" class="nav-link" data-i18n="navSkills">Skills</a>
+      <a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a>
+      <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+    </nav>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT</p>
+        <h2 class="section-title" data-i18n="aboutTitle">Turning Operations &amp; QA Data Into Decisions</h2>
+        <p data-i18n="aboutP1">
+          I am a Data &amp; BI Reporting Analyst with 5+ years of hands-on experience across customer operations, recruitment reporting, and bilingual Quality Assurance (QA) at Xceed and iSON Xperiences.
+        </p>
+        <p data-i18n="aboutP2">
+          Instead of just reporting numbers, I diagnose root causes—building Weekly &amp; Monthly Business Reviews (WBR/MBR), Star Schema models in Power BI, DAX measures, and SQL queries that reveal why SLAs drop and where coaching delivers immediate ROI.
+        </p>
+        <p data-i18n="aboutP3">
+          Fluent in English, Spanish, Arabic, and Turkish, I bridge technical BI engineering and executive stakeholder communication for remote and global teams.
+        </p>
+      </div>
+
+      <div class="about-kpis">
+        <div class="kpi-card">
+          <div class="kpi-top-bar"></div>
+          <span class="kpi-num" data-count="5">5+</span>
+          <span class="kpi-label" data-i18n="kpi1">Years in Operations, QA &amp; KPI Reporting</span>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top-bar"></div>
+          <span class="kpi-num" data-count="4">4</span>
+          <span class="kpi-label" data-i18n="kpi2">Languages (EN • ES • AR • TR)</span>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top-bar"></div>
+          <span class="kpi-num" data-count="9">9</span>
+          <span class="kpi-label" data-i18n="kpi3">End-to-End BI Portfolio Projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="eyebrow" data-i18n="skillsEyebrow">COMPETENCIES</p>
+      <h2 class="section-title" data-i18n="skillsTitle">Technical Expertise</h2>
+      <p class="section-sub" data-i18n="skillsSub">Tools I use to clean, model, analyze, and visualize business-critical data.</p>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">📊</span>
+            <div>
+              <h3>Power BI</h3>
+              <span class="skill-sub" data-i18n="skPbiSub">Interactive Dashboards &amp; Modeling</span>
+            </div>
+          </div>
+          <p data-i18n="skPbiDesc">End-to-end Star Schema modeling, Power Query ETL, custom DAX KPIs, SVG in-table progress bars, and Dark Glassmorphic UI.</p>
+          <div class="tag-row">
+            <span class="tag">Star Schema</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">SVG Visuals</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">🗄️</span>
+            <div>
+              <h3>SQL</h3>
+              <span class="skill-sub" data-i18n="skSqlSub">Root-Cause Querying &amp; Audits</span>
+            </div>
+          </div>
+          <p data-i18n="skSqlDesc">Writing clean analytical queries using CTEs, CASE WHEN aggregations, LEFT JOIN anti-joins, HAVING filters, and subqueries.</p>
+          <div class="tag-row">
+            <span class="tag">CTEs</span><span class="tag">LEFT JOIN</span><span class="tag">CASE WHEN</span><span class="tag">Subqueries</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">📑</span>
+            <div>
+              <h3>Microsoft Excel</h3>
+              <span class="skill-sub" data-i18n="skXlsSub">WBR / MBR &amp; Data Cleaning</span>
+            </div>
+          </div>
+          <p data-i18n="skXlsDesc">Automated operational trackers, Pivot Tables, Power Pivot, dynamic formulas, and executive QA/recruitment scorecards.</p>
+          <div class="tag-row">
+            <span class="tag">Pivot Tables</span><span class="tag">Power Pivot</span><span class="tag">XLOOKUP</span><span class="tag">WBR / MBR</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-head">
+            <span class="skill-icon">📈</span>
+            <div>
+              <h3>Tableau &amp; Python</h3>
+              <span class="skill-sub" data-i18n="skTabSub">Visual Storytelling &amp; Automation</span>
+            </div>
+          </div>
+          <p data-i18n="skTabDesc">Interactive Tableau dashboards and calculated KPIs, alongside active hands-on upskilling in Python (Pandas) for data workflows.</p>
+          <div class="tag-row">
+            <span class="tag">Tableau</span><span class="tag">KPI Scorecards</span><span class="tag">Python (Learning)</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <p class="eyebrow" data-i18n="projEyebrow">SELECTED WORK</p>
+          <h2 class="section-title" data-i18n="projTitle">Projects</h2>
+        </div>
+        <div class="filter-pills" id="projectFilters">
+          <button class="filter-pill active" data-filter="all">All (9)</button>
+          <button class="filter-pill" data-filter="powerbi">Power BI (7)</button>
+          <button class="filter-pill" data-filter="tableau">Tableau (1)</button>
+          <button class="filter-pill" data-filter="excel">Excel (1)</button>
+          <button class="filter-pill" data-filter="sql">SQL (1)</button>
+        </div>
+      </div>
+
+      <!-- Project 01 -->
+      <article class="project-card" data-tools="powerbi sql" style="--accent:#22D3EE;">
+        <div class="proj-top">
+          <div>
+            <span class="proj-num">01</span>
+            <h3>VoxServe Global CX — BPO Call Operations &amp; Quality Analytics</h3>
+          </div>
+          <span class="page-badge">Power BI • 3 Pages</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Star Schema linking fact_calls, fact_qa_audits, dim_agents, and DimDate.">Power BI +</button>
+          <button class="spot-pill" data-spot="Custom DAX for Abandon Rate %, SLA Rate %, QA Pass Rate, and dynamic SVG progress bars.">DAX +</button>
+          <button class="spot-pill" data-spot="SQL CTEs, CASE WHEN pass-rate calculations, and LEFT JOINs to catch 0-audit agents.">SQL +</button>
+          <span class="tap-hint" data-i18n="tapHint">Tap a skill to explore</span>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-kpis">
+          <div class="pkpi"><span class="pkpi-val">600</span><span class="pkpi-lbl">Customer Calls</span></div>
+          <div class="pkpi"><span class="pkpi-val">240</span><span class="pkpi-lbl">QA Audits</span></div>
+          <div class="pkpi"><span class="pkpi-val">23%</span><span class="pkpi-lbl">Peak Lunch Abandon</span></div>
+          <div class="pkpi"><span class="pkpi-val">84%</span><span class="pkpi-lbl">QA Pass Rate</span></div>
+        </div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_01_voxserve.png">
+            <img src="assets/proj_01_voxserve.png" alt="VoxServe Global CX Dashboard" />
+            <figcaption>Click to enlarge preview</figcaption>
+          </figure>
+          <div>
+            <p class="proj-question"><strong>Business Question:</strong> Why did overall SLA drop from 79% in August to 64% in October, and which QA defects and agents require immediate coaching?</p>
+            <div class="impact-box"><strong>IMPACT:</strong> Pinpointed a 19%–23% abandonment spike between 13:00 and 15:00 caused by overlapping lunch breaks, identified Hold Procedure (14 failures) in Billing_ES Evening shift, and flagged 2 unaudited agents (AG019 &amp; AG020).</div>
+            <div class="proj-actions">
+              <a href="https://lnkd.in/p/edzqHxsF" target="_blank" rel="noopener" class="btn btn-gold">Watch Video on LinkedIn</a>
+              <a href="https://github.com/aya-hussein-bi/bpo-customer-service-sql-analytics" target="_blank" rel="noopener" class="btn btn-outline">View SQL on GitHub</a>
+              <a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#14B8A6;">
+        <div class="proj-top">
+          <div><span class="proj-num">02</span><h3>Banking Analytics Dashboard</h3></div>
+          <span class="page-badge">Power BI • Nov–Dec 2026</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Interactive customer churn, segmentation, and retention analysis built in Power BI.">Microsoft Power BI +</button>
+          <button class="spot-pill" data-spot="Custom DAX measures for churn rate, retention trends, and banking KPIs.">DAX +</button>
+          <button class="spot-pill" data-spot="Executive visuals transforming raw banking records into risk & retention decisions.">Data Visualization +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_02_banking.png"><img src="assets/proj_02_banking.png" alt="Banking Analytics Dashboard" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Developed an interactive Power BI dashboard to analyze customer churn, customer segmentation, retention trends, and banking KPIs—transforming raw banking data into actionable business insights.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#F59E0B;">
+        <div class="proj-top">
+          <div><span class="proj-num">03</span><h3>Financial Analytics Dashboard</h3></div>
+          <span class="page-badge">Power BI • Nov–Dec 2026</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Revenue trends, profitability metrics, and KPI achievement tracking.">Financial Analysis +</button>
+          <button class="spot-pill" data-spot="Dynamic DAX measures paired with clean Excel & Power BI reporting.">DAX +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_03_financial.png"><img src="assets/proj_03_financial.png" alt="Financial Analytics Dashboard" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Designed a Power BI dashboard to monitor financial performance, revenue trends, profitability metrics, and KPI achievement to support executive financial decision-making.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 04 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#818CF8;">
+        <div class="proj-top">
+          <div><span class="proj-num">04</span><h3>HR Analytics Dashboard (HR Performance Management)</h3></div>
+          <span class="page-badge">Power BI</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Workforce performance, employee attrition, hiring trends, and HR KPIs.">HR Analytics +</button>
+          <button class="spot-pill" data-spot="DAX-driven retention and appraisal scorecards for HR leadership.">DAX +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_04_hr.png"><img src="assets/proj_04_hr.png" alt="HR Analytics Dashboard" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Developed an HR analytics dashboard to analyze workforce performance, employee attrition, hiring trends, and HR KPIs to support data-driven HR decisions.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 05 -->
+      <article class="project-card" data-tools="tableau" style="--accent:#F43F5E;">
+        <div class="proj-top">
+          <div><span class="proj-num">05</span><h3>Sales Analytics Dashboard (Tableau)</h3></div>
+          <span class="page-badge">Tableau</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Interactive geographic distribution, sub-category trends, and customer segment filtering.">Tableau +</button>
+          <button class="spot-pill" data-spot="Visual data storytelling and exploratory data analysis across regions.">Data Storytelling +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_06_sales_tableau.png"><img src="assets/proj_06_sales_tableau.png" alt="Sales Analytics Tableau" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Interactive Tableau dashboard exploring sales performance, customer purchasing behavior, geographic sales distribution, and product category trends through visual analytics.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 06 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#22D3EE;">
+        <div class="proj-top">
+          <div><span class="proj-num">06</span><h3>Sales Overview Analytics Dashboard</h3></div>
+          <span class="page-badge">Power BI</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Multi-year sales growth, average order value, and customer segmentation.">Data Modeling +</button>
+          <button class="spot-pill" data-spot="Category and regional profitability tracking with DAX KPIs.">DAX +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_07_sales_overview.png"><img src="assets/proj_07_sales_overview.png" alt="Sales Overview Analytics" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Interactive Power BI dashboard analyzing multi-year sales performance, profitability, customer segmentation, average order value, product returns, and regional performance.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 07 -->
+      <article class="project-card" data-tools="excel" style="--accent:#10B981;">
+        <div class="proj-top">
+          <div><span class="proj-num">07</span><h3>Sales Performance Dashboard (Excel)</h3></div>
+          <span class="page-badge">Microsoft Excel</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Built with Pivot Tables, Pivot Charts, and interactive Slicers on retail sales data.">Pivot Tables +</button>
+          <button class="spot-pill" data-spot="Tracks products, cities, states, and customer segments dynamically.">Interactive Reporting +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_08_sales_excel.png"><img src="assets/proj_08_sales_excel.png" alt="Sales Performance Excel" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Interactive Microsoft Excel dashboard using real-world retail sales data—combining Pivot Tables, Pivot Charts, and interactive Slicers to monitor sales, profitability, and regional trends.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 08 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#A855F7;">
+        <div class="proj-top">
+          <div><span class="proj-num">08</span><h3>Supply Chain Dashboard</h3></div>
+          <span class="page-badge">Power BI</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Covers procurement, inventory management, shipment performance, and supplier KPIs.">Supply Chain Ops +</button>
+          <button class="spot-pill" data-spot="Interactive Power BI visibility across end-to-end logistics.">Power BI +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_09_supply_chain.png"><img src="assets/proj_09_supply_chain.png" alt="Supply Chain Dashboard" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">End-to-end supply chain reporting dashboard covering procurement, inventory management, shipment performance, supplier analysis, and operational KPIs.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 09 -->
+      <article class="project-card" data-tools="powerbi" style="--accent:#38BDF8;">
+        <div class="proj-top">
+          <div><span class="proj-num">09</span><h3>Uber Ride Analytics Dashboard</h3></div>
+          <span class="page-badge">Power BI</span>
+        </div>
+        <div class="skill-pills-row">
+          <button class="spot-pill" data-spot="Analyzes booking performance, revenue trends, customer ratings, and ride completion.">Power BI +</button>
+          <button class="spot-pill" data-spot="DAX measures tracking vehicle performance and operational opportunities.">DAX +</button>
+        </div>
+        <div class="spotlight-box" hidden></div>
+        <div class="proj-split">
+          <figure class="shot-card" data-full="assets/proj_10_uber_ride.png"><img src="assets/proj_10_uber_ride.png" alt="Uber Ride Analytics Dashboard" /><figcaption>Click to enlarge preview</figcaption></figure>
+          <div>
+            <p class="proj-question">Interactive ride analytics dashboard analyzing booking performance, revenue trends, customer ratings, ride completion rates, and vehicle performance.</p>
+            <div class="proj-actions"><a href="https://www.linkedin.com/in/aya-hussein-460985418/details/projects/" target="_blank" rel="noopener" class="btn btn-outline">View on LinkedIn</a></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-box">
+      <p class="eyebrow" data-i18n="contactEyebrow">GET IN TOUCH</p>
+      <h2 class="section-title" data-i18n="contactTitle">Let's Turn Your Data Into Decisions</h2>
+      <p class="section-sub" data-i18n="contactSub">
+        Available for Junior Data Analyst / BI Reporting roles (Remote &amp; Hybrid) and freelance Power BI &amp; SQL projects.
+      </p>
+      <div class="hero-ctas center">
+        <a href="https://www.linkedin.com/in/aya-hussein-460985418/" target="_blank" rel="noopener" class="btn btn-gold">LinkedIn</a>
+        <a href="mailto:yoyo.hussein6644@gmail.com" class="btn btn-outline">yoyo.hussein6644@gmail.com</a>
+        <a href="https://github.com/aya-hussein-bi" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <a href="https://mostaql.com/u/Aya_analyst01" target="_blank" rel="noopener" class="btn btn-outline">Mostaql</a>
+        <a href="https://khamsat.com/user/aya_analyst01" target="_blank" rel="noopener" class="btn btn-outline">Khamsat</a>
+      </div>
+      <p class="copyright">© 2026 Aya Hussein • Data &amp; BI Reporting Analyst</p>
+    </div>
+  </section>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lbClose" class="lb-close" aria-label="Close">✕</button>
+    <img id="lbImg" src="" alt="Dashboard Preview" />
+  </div>
+
+  <!-- Back to top -->
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
